@@ -13,29 +13,29 @@ _Nota:_ Todos los comandos se ejecutan desde el directorio principal del proyect
 
 2. Asegurarse de que el repositorio local apunta a develop y contiene los últimos cambios
 
-   $ git stash
+`   $ git stash`
 
-   $ git checkout develop
+`   $ git checkout develop`
 
-   $ git pull
+`   $ git pull`
 
-   $ git stash pop
+`   $ git stash pop`
 
 3. Agregar cada archivo modificado a commitear al area de stage
 
-   $ git add ruta/del/archivo/modificado
+`   $ git add ruta/del/archivo/modificado`
 
 4. Asegurarse que todos los archivos modificados están en area de stage
 
-   $ git status
+`   $ git status`
 
 5. Realizar commit en el repositorio local
 
-   $ git commit -m "Mensaje explicando de forma breve el cambio realizado"
+`   $ git commit -m "Mensaje explicando de forma breve el cambio realizado"`
 
 6. Enviar el commit a la branch en este repositorio remoto
 
-   $ git push
+`   $ git push`
 
 7. Avisar al equipo de desarrollo.
 
